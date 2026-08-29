@@ -1,16 +1,60 @@
-## Hi there 👋
+# Hi, I'm Tasbeeh Mamdouh 👋
 
-<!--
-**tasbeehmamdouh/tasbeehmamdouh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Full-Stack Developer | React & Laravel
 
-Here are some ideas to get you started:
+I’m a Computer Science graduate passionate about building modern, responsive, and user-friendly web applications.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy turning ideas into real products, working across both frontend and backend, and continuously improving my development skills.
+
+---
+
+## 🛠️ Tech Stack
+
+### Frontend
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+
+### Backend
+- Laravel
+- PHP
+- REST APIs
+
+### Database & Tools
+- MySQL
+- Git
+- GitHub
+- Postman
+- VS Code
+
+---
+
+## 🚀 What I Build
+
+- Responsive web applications
+- E-commerce platforms
+- RESTful APIs
+- Admin dashboards
+- Full-stack applications
+- Modern and user-friendly interfaces
+
+---
+
+## 📌 Featured Projects
+
+I’m currently building and improving projects that demonstrate my frontend and backend development skills.
+
+More projects coming soon.
+
+---
+
+## 📫 Let's Connect
+
+- 💼 LinkedIn: [Tasbeeh Mamdouh](https://www.linkedin.com/in/tasbeeh-mamdouh?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+- 🌐 Portfolio: [My Portfolio](my-new-portofolio-six.vercel.app)
+
+---
+
+⭐ Feel free to explore my repositories!
