@@ -1,6 +1,6 @@
-# Hi, I'm Tasbeeh Mamdouh 👋
+# Hi, I'm Tasbeeh  
 
-### Full-Stack Developer | React & Laravel
+### Web dev.
 
 I’m a Computer Science graduate passionate about building modern, responsive, and user-friendly web applications.
 
@@ -31,7 +31,7 @@ I enjoy turning ideas into real products, working across both frontend and backe
 
 ---
 
-## 🚀 What I Build
+##  What I Build
 
 - Responsive web applications
 - E-commerce platforms
@@ -42,7 +42,7 @@ I enjoy turning ideas into real products, working across both frontend and backe
 
 ---
 
-## 📌 Featured Projects
+##  Featured Projects
 
 I’m currently building and improving projects that demonstrate my frontend and backend development skills.
 
@@ -50,11 +50,11 @@ More projects coming soon.
 
 ---
 
-## 📫 Let's Connect
+##  Let's Connect
 
-- 💼 LinkedIn: [Tasbeeh Mamdouh](https://www.linkedin.com/in/tasbeeh-mamdouh?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
-- 🌐 Portfolio: [My Portfolio](https://tasbeehmamdouh.github.io/)
+-  LinkedIn: [Tasbeeh Mamdouh](https://www.linkedin.com/in/tasbeeh-mamdouh?utm_source=share_via&utm_content=profile&utm_medium=member_ios)
+-  Portfolio: [My Portfolio](https://tasbeehmamdouh.github.io/)
 
 ---
 
-⭐ Feel free to explore my repositories!
+ Feel free to explore my repositories!
